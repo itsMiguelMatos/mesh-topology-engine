@@ -1,0 +1,27 @@
+open-patch.obj
+V=4 E=5 F=2 chi=1 components=1 boundaryLoops=1
+boundary=[Edge[lo=0, hi=1], Edge[lo=0, hi=3], Edge[lo=1, hi=2], Edge[lo=2, hi=3]]
+nonManifoldEdges=[]
+windingConflicts=[]
+nonManifoldVertices=[]
+degenerate=[] duplicates=[]
+closedConsistentlyWoundManifold=false
+
+tetrahedron.obj
+V=4 E=6 F=4 chi=2 components=1 boundaryLoops=0
+boundary=[]
+nonManifoldEdges=[]
+windingConflicts=[]
+nonManifoldVertices=[]
+degenerate=[] duplicates=[]
+closedConsistentlyWoundManifold=true
+
+vertex-contact.obj
+V=7 E=12 F=8 chi=3 components=2 boundaryLoops=0
+boundary=[]
+nonManifoldEdges=[]
+windingConflicts=[]
+nonManifoldVertices=[0]
+degenerate=[] duplicates=[]
+closedConsistentlyWoundManifold=false
+
